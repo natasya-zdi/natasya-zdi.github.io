@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Natasya | Developer Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <nav class="navbar">
+            <a href="#home" class="logo">natasya<span>.</span></a>
+
+            <button id="menu-toggle">☰</button>
+
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+
+        <section id="home" class="hero">
+            <div class="hero-content">
+                <p class="eyebrow">HELLO, I'M</p>
+
+                <h1>Nur Alia<br>Natasya<span>.</span></h1>
+
+                <h2>Aspiring Software Developer</h2>
+
+                <p class="hero-description">
+                    Computer Science student passionate about
+                    building meaningful digital solutions through
+                    software development, technology and design.
+                </p>
+
+                <div class="hero-buttons">
+                    <a href="#projects" class="btn primary">
+                        Explore My Work
+                    </a>
+
+                    <a href="https://github.com/natasya-zdi"
+                       target="_blank" class="btn secondary">
+                        GitHub Profile
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <section id="about" class="section">
+            <p class="section-label">01 / ABOUT ME</p>
+
+            <h2>Behind the code.</h2>
+
+            <p>
+                I am a Computer Science undergraduate
+                specialising in Software Development at
+                Universiti Sultan Zainal Abidin (UniSZA).
+            </p>
+
+            <p>
+                My interests include application development,
+                database management and designing practical
+                solutions to real-world problems.
+            </p>
+
+            <div class="education-card">
+                <h3>Education</h3>
+                <p>Bachelor of Computer Science
+                (Software Development) with Honours</p>
+                <p>Universiti Sultan Zainal Abidin</p>
+            </div>
+        </section>
+
+        <section id="skills" class="section">
+            <p class="section-label">02 / TECHNICAL SKILLS</p>
+
+            <h2>My technical toolkit.</h2>
+
+            <div class="skills-grid">
+
+                <div class="skill-card">
+                    <h3>Frontend Development</h3>
+                    <p>HTML, CSS, JavaScript, Flutter</p>
+                </div>
+
+                <div class="skill-card">
+                    <h3>Backend Development</h3>
+                    <p>PHP, CodeIgniter 4, REST API</p>
+                </div>
+
+                <div class="skill-card">
+                    <h3>Database Management</h3>
+                    <p>MySQL, SQL, phpMyAdmin</p>
+                </div>
+
+                <div class="skill-card">
+                    <h3>Data Engineering</h3>
+                    <p>Python, dbt, Airflow, DuckDB</p>
+                </div>
+
+                <div class="skill-card">
+                    <h3>Development Tools</h3>
+                    <p>Git, GitHub, VS Code, XAMPP</p>
+                </div>
+
+                <div class="skill-card">
+                    <h3>System Design</h3>
+                    <p>UML, DFD, ERD, Software Modelling</p>
+                </div>
+
+            </div>
+        </section>
+
+        <section id="projects" class="section">
+            <p class="section-label">03 / SELECTED PROJECTS</p>
+
+            <h2>Things I've worked on.</h2>
+
+            <div class="projects-grid">
+
+                <article class="project-card">
+                    <span class="project-number">01</span>
+
+                    <h3>UniPass</h3>
+                    <p>Vehicle Management System</p>
+
+                    <p>
+                        A university vehicle management system
+                        featuring vehicle applications, HEPA
+                        approval and payment verification.
+                    </p>
+
+                    <div class="tags">
+                        <span>Flutter</span>
+                        <span>CodeIgniter 4</span>
+                        <span>MySQL</span>
+                    </div>
+
+                    <a href="https://github.com/natasya-zdi/Unipass-Vehicle-Management-System-"
+                       target="_blank">
+                        View Repository →
+                    </a>
+                </article>
+
+                <article class="project-card">
+                    <span class="project-number">02</span>
+
+                    <h3>PurrfectPin</h3>
+                    <p>Final Year Project Concept</p>
+
+                    <p>
+                        A community-driven stray cat directory
+                        and gamified tracking system designed
+                        to encourage animal welfare.
+                    </p>
+
+                    <div class="tags">
+                        <span>System Design</span>
+                        <span>Gamification</span>
+                    </div>
+                </article>
+
+                <article class="project-card">
+                    <span class="project-number">03</span>
+
+                    <h3>NYC Taxi Data Pipeline</h3>
+                    <p>Data Engineering Project</p>
+
+                    <p>
+                        A data pipeline project focused on
+                        transforming and analysing taxi trip
+                        data to generate business insights.
+                    </p>
+
+                    <div class="tags">
+                        <span>Python</span>
+                        <span>dbt</span>
+                        <span>Airflow</span>
+                        <span>DuckDB</span>
+                    </div>
+                </article>
+
+            </div>
+        </section>
+
+        <section id="contact" class="section contact">
+            <p class="section-label">04 / CONTACT</p>
+
+            <h2>Let's build something together.</h2>
+
+            <p>
+                Open to internship opportunities,
+                collaborations and professional connections.
+            </p>
+
+            <a href="https://github.com/natasya-zdi"
+               target="_blank" class="btn primary">
+                Connect on GitHub
+            </a>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>
+            © <span id="year">2026</span> Nur Alia Natasya.
+            All rights reserved.
+        </p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
